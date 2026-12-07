@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "chapter": 2,
+  "name": "GoogleDetox",
+  "title": {
+    "en": "Less Google, More Control",
+    "fr": "Moins de Google, plus de contrôle"
+  },
+  "repository": "https://github.com/RufusTheDwarf/GoogleDetox",
+  "download_zip": "https://github.com/RufusTheDwarf/GoogleDetox/archive/refs/heads/main.zip",
+  "guides": {
+    "en": "docs/guide-en.md",
+    "fr": "docs/guide-fr.md"
+  },
+  "offline_checklist": "offline/index.html",
+  "previous": "https://github.com/RufusTheDwarf/UnknownSources",
+  "next": "https://github.com/RufusTheDwarf/FirstAPK",
+  "requires_root": false,
+  "requires_computer": false
+}
